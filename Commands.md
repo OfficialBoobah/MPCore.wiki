@@ -1,6 +1,6 @@
 Commands List:
 
-**# Player**
+# **Player**
 
 * /me
 * /ping (/lag)
