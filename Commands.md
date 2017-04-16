@@ -1,35 +1,45 @@
 Commands List:
-/me - (Player)
-/ping - (Player)
-- /lag
-/message <player> <message> - (Player)
-- /w, /whisper, /tell, /msg, /m, /t
-/r <message> - (Player)
-/rules - (Player)
-/a <message> - (Player)
-- /admin
 
-/ma <player> <message> - (Trainee)
-/ra <message> - (Trainee)
-/incognito - (Trainee)
-- /vanish
-/locate <player> - (Trainee)
-- /where, /find
+**# Player**
 
-/s <message> - (Mod)
-/tp <player> (Mod)
+* /me
+* /ping (/lag)
+* /message <player> <message> (/w, /whisper, /tell, /msg, /m, /t)
+* /r <message>
+* /rules
+* /a <message> (/admin)
 
-/testrank <player> [<rank> | RESET] - (Sr.Mod)
+# **Trainee**
 
-/global <message> - (Jr.Dev)
+* /ma <player> <message>
+* /ra <message>
+* /incognito (/vanish)
+* /locate <player> (/where, /find)
 
-/tp [here | <player>] <target> - (Admin)
-/tp <x> <y> <z> - (Admin)
-/ticket <player> <amount - (Admin)
-/news [list | add | set | delete] <args> - (Admin)
-/updaterank <player> <rank> - (Admin)
-/announce <message> - (Admin)
-/gm [player] - (Admin)
+# **Mod**
 
-/givestat <player> Global.ExpEarned <amount> - (Owner)
-/tp all - (Owner)
+* /s <message>
+* /tp <player>
+
+# **Sr.Mod**
+
+* /testrank <player> [<rank> | RESET]
+
+# **Jr.Dev**
+
+* /global <message>
+
+# **Admin**
+
+* /tp [here | <player>] <target>
+* /tp <x> <y> <z>
+* /ticket <player> <amount>
+* /news [list | add | set | delete] <args>
+* /updaterank <player> <rank>
+* /announce <message>
+* /gm [player]
+
+# **Owner**
+
+* /givestat <player> Global.ExpEarned <amount>
+* /tp all
