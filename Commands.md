@@ -1,45 +1,51 @@
 Commands List:
 
-# **Player**
+**Player**
+/me
+/ping (/lag)
+/message <player> <message> (/w, /whisper, /tell, /msg, /m, /t)
+/r <message>
+/rules
+/a <message> (/admin)
 
-* /me
-* /ping (/lag)
-* /message <player> <message> (/w, /whisper, /tell, /msg, /m, /t)
-* /r <message>
-* /rules
-* /a <message> (/admin)
+**Titan**
+/report <player> <reason>
 
-# **Trainee**
+**Trainee**
 
-* /ma <player> <message>
-* /ra <message>
-* /incognito (/vanish)
-* /locate <player> (/where, /find)
+/ma <player> <message>
+/ra <message>
+/incognito (/vanish)
+/locate <player> (/where, /find)
 
-# **Mod**
+**Mod**
 
-* /s <message>
-* /tp <player>
+/s <message>
+/tp <player>
+/reporthandle <reportId> (/rh)
+/reportclose <reportId> (/rc)
 
-# **Sr.Mod**
+**Sr.Mod**
 
-* /testrank <player> [<rank> | RESET]
+/testrank <player> [<rank> | RESET]
 
-# **Jr.Dev**
+**Jr.Dev**
 
-* /global <message>
+/global <message>
 
-# **Admin**
+**Admin**
 
-* /tp [here | <player>] <target>
-* /tp <x> <y> <z>
-* /ticket <player> <amount>
-* /news [list | add | set | delete] <args>
-* /updaterank <player> <rank>
-* /announce <message>
-* /gm [player]
+/tp [here | <player>] <target>
+/tp <x> <y> <z>
+/ticket <player> <amount>
+/news [list | add | set | delete] <args>
+/updaterank <player> <rank>
+/announce <message>
+/gm [player]
+/gem <player> <amount>
+/shard <player> <amount>
+/setlevel <player> <kit> <level>
+/givestat <player> Global.ExpEarned <amount>
 
-# **Owner**
-
-* /givestat <player> Global.ExpEarned <amount>
-* /tp all
+**Owner**
+/tp all
